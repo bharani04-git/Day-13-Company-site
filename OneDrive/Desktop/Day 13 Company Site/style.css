@@ -1,0 +1,37 @@
+/* Dark and Light Theme */
+
+body {
+    background-color: #ffffff;
+    color: #212529;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+/* Dark Mode */
+body.dark-theme {
+    background-color: #121212;
+    color: #ffffff;
+}
+
+/* Dark Mode Cards */
+body.dark-theme .card {
+    background-color: #1e1e1e;
+    color: #ffffff;
+    border-color: #444444;
+}
+
+/* Dark Mode Live Data Section */
+body.dark-theme #live-data {
+    background-color: #1a1a1a !important;
+}
+
+/* Dark Mode Form */
+body.dark-theme .form-control {
+    background-color: #1e1e1e;
+    color: #ffffff;
+    border-color: #555555;
+}
+
+/* Placeholder Text */
+body.dark-theme .form-control::placeholder {
+    color: #cccccc;
+}
